@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Landing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="header">
+    <div class="container">
+        <a href="#" class="logo text-gradient header-logo">StarBucks</a>
+
+        <nav class="header-nav">
+            <ul class="header-list">
+                <li><a href="">Home</a></li>
+                <li><a href="">Select</a></li>
+                <li><a href="#products">Shop</a></li>
+            </ul>
+        </nav>
+    </div>
+   </header> 
+
+   <main class="main">
+    <section class="welcome">
+        <div class="container">
+
+            <div class="welcome-desc">
+
+        <h1 class="title welcome-title">New Cafe
+        <!-- br т к если задать макс длинну то by не перенесеться -->
+        <br>by <span class="text-gradient">StarBucks</span></h1> 
+        <!-- span блок пустышка для градиента текста -->
+
+        <p class="welcome-text">
+            Have time to buy the most harmonious drinks in the 
+            new Starbucks coffee and don't forget about the discount!
+        </p>
+
+        <div class="welcome-btns-wrapper">
+            <a href="#" class="btn">Select a coffee </a>
+            <a href="" class="link">More</a>
+        </div>
+        <div class="stats">
+            <p class="stats-item">
+            <span class="stats-num">9k</span> 
+            Premium
+            Usres 
+            </p>
+
+            <p class="stats-item">
+            <span class="stats-num">2k</span>  
+            Happy
+            Customer
+            </p>
+
+            <p class="stats-item">
+            <span class="stats-num">28</span>  
+            Awards
+            Winning
+            </p>
+            
+        </div>
+
+        </div>
+        <!-- класс нужен чтобы добавить на фон линии -->
+        <div class="welcome-img-wrapper">
+            <img src="./images/cups/green-big.png" alt="" class="welcome-img">
+        </div>
+
+    </div>
+    </section>
+
+    <section class="benefits">
+        <div class="container benefits-container">
+
+            <p class="benefits-badge">we<br> have</p>
+            
+            <!-- нужно чтобы повесить фон с помощью псевдо элементов -->
+            <div class="benefits-item">
+                <div class="benefits-img-wrapper">
+                <img src="./images/icons/3d/heart.png" alt="" class="benefits-icon benefits-heart">
+                </div>
+
+                <p class="benefits-title">Tasty</p>
+                <p class="benefits-desc">We have the most delicious coffee</p>
+            </div>
+
+            <div class="benefits-item">
+                <div class="benefits-img-wrapper">
+                <img src="./images/icons/3d/rocket.png" alt="" class="benefits-icon benefits-rocket">
+                </div>
+
+                <p class="benefits-title">Fast</p>
+                <p class="benefits-desc">Our cafe will serve you quickly</p>
+            </div>
+
+            <div class="benefits-item">
+                <div class="benefits-img-wrapper">
+                <img src="./images/icons/3d/money.png" alt="" class="benefits-icon benefits-money">
+                </div>
+
+                <p class="benefits-title">Available</p>
+                <p class="benefits-desc">Cafe will serveat the most pleasant prices</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-img-wrapper">
+                <img src="./images/room.jpg" alt="" class="stats-img">
+            </div>
+
+            <div class="stats-text">
+                <h2 class="title stats-title">We make <span class="text-gradient">delicious</span></h2>
+                <p class="stats-desc">Only in 2021 we have made more than 100,000 orders for you, your loved ones, all of you, and in 2022 we are ready to destroy the market</p>
+                <img src="./images/kitchen.jpg" alt="" class="stats-pic">
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="container">
+            <div class="products-text">
+                <h2 class="title products-title">New Our <br>
+                <span class="text-gradient">Products</span></h2>
+
+                    <p class="products-desc">Have time to buy the most harmonious drinks in the new Starbucks coffee and don't forget about the discount!  Starbucks coffee and don't forget about the discount!</p>
+            </div>
+
+            <div class="products-cards">
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/cups/green.png" alt="" class="card-img">
+                    </div>
+                    <p class="card-title">Latte</p>
+                    <p class="card-desc">Our cafe will serve you quickly</p>
+                    <div class="card-row">
+                        <p class="card-price">7,45$</p>
+                        <p class="card-size">330 ml</p>
+                    </div>
+                    <button class="btn card-btn">Buy Product</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/cups/brown.png" alt="" class="card-img">
+                    </div>
+                    <p class="card-title">Espresso</p>
+                    <p class="card-desc">Our cafe will serve you quickly</p>
+                    <div class="card-row">
+                        <p class="card-price">7,45$</p>
+                        <p class="card-size">330 ml</p>
+                    </div>
+                    <button class="btn card-btn">Buy Product</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/cups/yellow.png" alt="" class="card-img">
+                    </div>
+                    <p class="card-title">Americano</p>
+                    <p class="card-desc">Our cafe will serve you quickly</p>
+                    <div class="card-row">
+                        <p class="card-price">7,45$</p>
+                        <p class="card-size">330 ml</p>
+                    </div>
+                    <button class="btn card-btn">Buy Product</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/cups/green.png" alt="" class="card-img">
+                    </div>
+                    <p class="card-title">Cappuccino</p>
+                    <p class="card-desc">Our cafe will serve you quickly</p>
+                    <div class="card-row">
+                        <p class="card-price">7,45$</p>
+                        <p class="card-size">330 ml</p>
+                    </div>
+                    <button class="btn card-btn">Buy Product</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="events">
+      <div class="container">
+        <div class="text-row-reverse">
+          <h2 class="title text-row__title">Our New <span class="text-gradient">Events</span></h2>
+          <p class="text-row-desc">Only in 2021 we have made more than 100,000 orders for you, your loved ones, all of you, and in 2022 we are ready to destroy the market</p>
+        </div>
+
+        <div class="events__inner-wrapper">
+          <div class="event event--price">
+            <h3 class="event__title">TWO COFFEE FOR 1 PRICE</h3>
+            <a href="#" class="btn event__btn">More</a>
+          </div>
+          <div class="event event--kitchen">
+            <h3 class="event__title">Kitchen<br>tour</h3>
+            <a href="#" class="btn event__btn">More</a>
+          </div>
+          <div class="event event--free">
+            <h3 class="event__title">FREE COFFEE FOR 3 COFFEE</h3>
+            <a href="#" class="btn event__btn">More</a>
+          </div>
+          <div class="event event--social">
+            <h3 class="event__title">OUR<br>SOCIALS</h3>
+            <a href="#" class="btn event__btn">More</a>
+          </div>
+          <div class="event event--choose">
+            <h3 class="event__title">WHERE ARE YOU CHOOSE US?</h3>
+            <a href="#" class="btn event__btn">More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts">
+        <div class="container">
+            <div class="contacts-text">
+            <h2 class="title contacts-title">Our <br>
+                <span class="text-gradient">Contacts</span></h2>
+                <p class="contacts-desc">Have time to buy the most harmonious drinks in the new Starbucks coffee and don't forget about the discount!</p>
+                <a href="tel:+79999999999" class="contacts-phone">+7-999-999-99-99</a>
+                </div>
+
+                <div class="contacts-img-wrapper">
+                    <div class="contacts-img-inner-wrapper">
+                        <img src="./images/signboard.jpg" alt="" class="contacts-img">
+                    </div>
+                </div>
+        </div>
+    </section>
+   </main>
+
+   <footer class="footer">
+    <div class="container">
+
+        <div class="footer-row">
+
+        <a href="#" class="logo text-gradient footer-logo">StarBucks</a>
+
+        <nav class="footer-nav">
+            <div class="footer-nav-col">
+                <a href="#" class="footer-nav-link">Main</a>
+                <a href="#" class="footer-nav-link">Buy</a>
+                <a href="#" class="footer-nav-link">More</a>
+            </div>
+
+            <div class="footer-nav-col">
+                <a href="#" class="footer-nav-link">We make</a>
+                <a href="#" class="footer-nav-link">Process</a>
+            </div>
+
+            <div class="footer-nav-col">
+                <a href="#" class="footer-nav-link">Products</a>
+                <a href="#" class="footer-nav-link">Cappuccino</a>
+                <a href="#" class="footer-nav-link">Fast</a>
+                <a href="#" class="footer-nav-link">Fast</a>
+            </div>
+
+            <div class="footer-nav-col">
+                <a href="#" class="footer-nav-link">Events</a>
+                <a href="#" class="footer-nav-link">Drinks</a>
+                <a href="#" class="footer-nav-link">Eat</a>
+            </div> 
+        </nav>
+
+        <a href="#" class="footer-up-link">
+            <img src="./images/icons/arrow.svg" alt="" class="footer-arrow">
+        </a>
+        </div>
+
+        <a href="tel:+79999999999" class="text-gradient footer-phone">+7-999-999-99-99</a>
+    </div>
+   </footer>
+</body>
+</html>
